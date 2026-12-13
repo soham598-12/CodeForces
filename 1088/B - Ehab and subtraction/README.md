@@ -1,0 +1,17 @@
+<h2><a href="https://codeforces.com/contest/1088/problem/B" target="_blank" rel="noopener noreferrer">1088B — Ehab and subtraction</a></h2>
+
+| | |
+|---|---|
+| **Difficulty** | 1000 |
+| **Language** | C++17 (GCC 7-32) |
+| **Verdict** | ✅ Accepted |
+| **Problem Link** | [Codeforces 1088B](https://codeforces.com/contest/1088/problem/B) |
+
+## Topics
+`implementation` `sortings`
+
+---
+
+## Problem Statement
+
+<div class="header"><div class="title">B. Ehab and subtraction</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>You're given an array $$$a$$$. You should repeat the following operation $$$k$$$ times: find the minimum non-zero element in the array, print it, and then subtract it from all the non-zero elements of the array. If all the elements are 0s, just print 0.</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first line contains integers $$$n$$$ and $$$k$$$ $$$(1 \le n,k \le 10^5)$$$, the length of the array and the number of operations you should perform.</p><p>The second line contains $$$n$$$ space-separated integers $$$a_1, a_2, \ldots, a_n$$$ $$$(1 \le a_i \le 10^9)$$$, the elements of the array.</p></div><div class="output-specification"><div class="section-title">Output</div><p>Print the minimum non-zero element before each operation in a new line.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id006712217267715526" id="id003367066747398775" class="input-output-copier">Copy</div></div><pre id="id006712217267715526">3 5<br>1 2 3<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id0035951777691194686" id="id0031112085731567984" class="input-output-copier">Copy</div></div><pre id="id0035951777691194686">1<br>1<br>1<br>0<br>0<br></pre></div><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id008772412397980152" id="id0047875472153218224" class="input-output-copier">Copy</div></div><pre id="id008772412397980152">4 2<br>10 3 5 3<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id007199153278697906" id="id0017822377595190964" class="input-output-copier">Copy</div></div><pre id="id007199153278697906">3<br>2<br></pre></div></div></div><div class="note"><div class="section-title">Note</div><p>In the first sample:</p><p>In the first step: the array is $$$[1,2,3]$$$, so the minimum non-zero element is 1.</p><p>In the second step: the array is $$$[0,1,2]$$$, so the minimum non-zero element is 1.</p><p>In the third step: the array is $$$[0,0,1]$$$, so the minimum non-zero element is 1.</p><p>In the fourth and fifth step: the array is $$$[0,0,0]$$$, so we printed 0.</p><p>In the second sample:</p><p>In the first step: the array is $$$[10,3,5,3]$$$, so the minimum non-zero element is 3.</p><p>In the second step: the array is $$$[7,0,2,0]$$$, so the minimum non-zero element is 2.</p></div>
