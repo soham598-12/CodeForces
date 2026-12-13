@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 12 | 8 |
+| 13 | 10 |
 
 ---
 
@@ -14,7 +14,9 @@
 
 - [brute force](#brute-force) (1)
 - [constructive algorithms](#constructive-algorithms) (1)
+- [dp](#dp) (1)
 - [games](#games) (2)
+- [graphs](#graphs) (1)
 - [greedy](#greedy) (6)
 - [implementation](#implementation) (1)
 - [math](#math) (9)
@@ -35,12 +37,24 @@
 |---|---------|------------|----------|
 | 1859A | [United We Stand](https://codeforces.com/contest/1859/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1859/A%20-%20United%20We%20Stand/solution.c) |
 
+### dp
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2295E | [Division Path](https://codeforces.com/contest/2295/problem/E) | Unrated | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/2295/E%20-%20Division%20Path/solution.cpp) |
+
 ### games
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1858A | [Buttons](https://codeforces.com/contest/1858/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1858/A%20-%20Buttons/solution.c) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.c) |
+
+### graphs
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2295E | [Division Path](https://codeforces.com/contest/2295/problem/E) | Unrated | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/2295/E%20-%20Division%20Path/solution.cpp) |
 
 ### greedy
 
