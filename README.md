@@ -6,27 +6,36 @@
 
 | Total Problems | Topics |
 |---|---|
-| 28 | 13 |
+| 43 | 16 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [*special](#special) (1)
 - [bitmasks](#bitmasks) (2)
-- [brute force](#brute-force) (6)
-- [constructive algorithms](#constructive-algorithms) (5)
-- [dp](#dp) (1)
+- [brute force](#brute-force) (10)
+- [constructive algorithms](#constructive-algorithms) (10)
+- [dp](#dp) (2)
 - [games](#games) (2)
 - [geometry](#geometry) (1)
+- [graph matchings](#graph-matchings) (1)
 - [graphs](#graphs) (1)
-- [greedy](#greedy) (12)
-- [implementation](#implementation) (6)
-- [math](#math) (15)
-- [number theory](#number-theory) (3)
-- [sortings](#sortings) (3)
+- [greedy](#greedy) (17)
+- [implementation](#implementation) (12)
+- [math](#math) (19)
+- [number theory](#number-theory) (4)
+- [sortings](#sortings) (5)
+- [strings](#strings) (4)
 - [two pointers](#two-pointers) (1)
 
 ---
+
+### *special
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2214A | [Odd One Out](https://codeforces.com/contest/2214/problem/A) | Unrated | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2214/A%20-%20Odd%20One%20Out/solution.c) |
 
 ### bitmasks
 
@@ -39,27 +48,37 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1761A | [Two Permutations](https://codeforces.com/contest/1761/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1761/A%20-%20Two%20Permutations/solution.c) |
 | 1766A | [Extremely Round](https://codeforces.com/contest/1766/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1766/A%20-%20Extremely%20Round/solution.c) |
 | 1788A | [One and Two](https://codeforces.com/contest/1788/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1788/A%20-%20One%20and%20Two/solution.c) |
 | 1805A | [We Need the Zero](https://codeforces.com/contest/1805/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1805/A%20-%20We%20Need%20the%20Zero/solution.c) |
+| 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.cpp) |
 | 1853A | [Desorting](https://codeforces.com/contest/1853/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1853/A%20-%20Desorting/solution.c) |
+| 1881A | [Don't Try to Count](https://codeforces.com/contest/1881/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/soham598-12/CodeForces/blob/HEAD/1881/A%20-%20Don't%20Try%20to%20Count/solution.cpp) |
 | 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.c) |
 | 2200B | [Deletion Sort](https://codeforces.com/contest/2200/problem/B) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2200/B%20-%20Deletion%20Sort/solution.c) |
+| 2204A | [Passing the Ball](https://codeforces.com/contest/2204/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2204/A%20-%20Passing%20the%20Ball/solution.c) |
 
 ### constructive algorithms
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1761A | [Two Permutations](https://codeforces.com/contest/1761/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1761/A%20-%20Two%20Permutations/solution.c) |
+| 1783A | [Make it Beautiful](https://codeforces.com/contest/1783/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1783/A%20-%20Make%20it%20Beautiful/solution.cpp) |
 | 1831A | [Twin Permutations](https://codeforces.com/contest/1831/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1831/A%20-%20Twin%20Permutations/solution.c) |
 | 1837A | [Grasshopper on a Line](https://codeforces.com/contest/1837/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1837/A%20-%20Grasshopper%20on%20a%20Line/solution.c) |
 | 1845A | [Forbidden Integer](https://codeforces.com/contest/1845/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1845/A%20-%20Forbidden%20Integer/solution.c) |
 | 1859A | [United We Stand](https://codeforces.com/contest/1859/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1859/A%20-%20United%20We%20Stand/solution.c) |
+| 1862B | [Sequence Game](https://codeforces.com/contest/1862/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1862/B%20-%20Sequence%20Game/solution.cpp) |
 | 1890A | [Doremy's Paint 3](https://codeforces.com/contest/1890/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1890/A%20-%20Doremy's%20Paint%203/solution.c) |
+| 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.c) |
+| 2210A | [A Simple Sequence](https://codeforces.com/contest/2210/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2210/A%20-%20A%20Simple%20Sequence/solution.cpp) |
 
 ### dp
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2210A | [A Simple Sequence](https://codeforces.com/contest/2210/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2210/A%20-%20A%20Simple%20Sequence/solution.cpp) |
 | 2295E | [Division Path](https://codeforces.com/contest/2295/problem/E) | Unrated | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/2295/E%20-%20Division%20Path/solution.cpp) |
 
 ### games
@@ -75,6 +94,12 @@
 |---|---------|------------|----------|
 | 1806A | [Walking Master](https://codeforces.com/contest/1806/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1806/A%20-%20Walking%20Master/solution.c) |
 
+### graph matchings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2214A | [Odd One Out](https://codeforces.com/contest/2214/problem/A) | Unrated | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2214/A%20-%20Odd%20One%20Out/solution.c) |
+
 ### graphs
 
 | # | Problem | Difficulty | Solution |
@@ -88,15 +113,20 @@
 | 1777A | [Everybody Likes Good Arrays!](https://codeforces.com/contest/1777/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1777/A%20-%20Everybody%20Likes%20Good%20Arrays!/solution.c) |
 | 1806A | [Walking Master](https://codeforces.com/contest/1806/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1806/A%20-%20Walking%20Master/solution.c) |
 | 1834A | [Unit Array](https://codeforces.com/contest/1834/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1834/A%20-%20Unit%20Array/solution.c) |
+| 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.cpp) |
 | 1853A | [Desorting](https://codeforces.com/contest/1853/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1853/A%20-%20Desorting/solution.c) |
 | 1857A | [Array Coloring](https://codeforces.com/contest/1857/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1857/A%20-%20Array%20Coloring/solution.c) |
 | 1858A | [Buttons](https://codeforces.com/contest/1858/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1858/A%20-%20Buttons/solution.c) |
 | 1878A | [How Much Does Daytona Cost?](https://codeforces.com/contest/1878/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1878/A%20-%20How%20Much%20Does%20Daytona%20Cost%3F/solution.c) |
+| 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.c) |
 | 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1901/A%20-%20Line%20Trip/solution.c) |
 | 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.c) |
 | 2185B | [Prefix Max](https://codeforces.com/contest/2185/problem/B) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2185/B%20-%20Prefix%20Max/solution.c) |
 | 2200A | [Eating Game](https://codeforces.com/contest/2200/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2200/A%20-%20Eating%20Game/solution.c) |
 | 2200B | [Deletion Sort](https://codeforces.com/contest/2200/problem/B) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2200/B%20-%20Deletion%20Sort/solution.c) |
+| 2204B | [Right Maximum](https://codeforces.com/contest/2204/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2204/B%20-%20Right%20Maximum/solution.cpp) |
+| 2207A | [1-1](https://codeforces.com/contest/2207/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2207/A%20-%201-1/solution.c) |
+| 2210A | [A Simple Sequence](https://codeforces.com/contest/2210/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2210/A%20-%20A%20Simple%20Sequence/solution.cpp) |
 
 ### implementation
 
@@ -108,12 +138,19 @@
 | 1814A | [Coins](https://codeforces.com/contest/1814/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1814/A%20-%20Coins/solution.c) |
 | 1829B | [Blank Space](https://codeforces.com/contest/1829/problem/B) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1829/B%20-%20Blank%20Space/solution.c) |
 | 1845A | [Forbidden Integer](https://codeforces.com/contest/1845/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1845/A%20-%20Forbidden%20Integer/solution.c) |
+| 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.cpp) |
+| 1873C | [Target Practice](https://codeforces.com/contest/1873/problem/C) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1873/C%20-%20Target%20Practice/solution.cpp) |
+| 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.c) |
+| 2204A | [Passing the Ball](https://codeforces.com/contest/2204/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2204/A%20-%20Passing%20the%20Ball/solution.c) |
+| 2211A | [Antimedian Deletion](https://codeforces.com/contest/2211/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2211/A%20-%20Antimedian%20Deletion/solution.cpp) |
+| 2214A | [Odd One Out](https://codeforces.com/contest/2214/problem/A) | Unrated | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2214/A%20-%20Odd%20One%20Out/solution.c) |
 
 ### math
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1777A | [Everybody Likes Good Arrays!](https://codeforces.com/contest/1777/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1777/A%20-%20Everybody%20Likes%20Good%20Arrays!/solution.c) |
+| 1783A | [Make it Beautiful](https://codeforces.com/contest/1783/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1783/A%20-%20Make%20it%20Beautiful/solution.cpp) |
 | 1788A | [One and Two](https://codeforces.com/contest/1788/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1788/A%20-%20One%20and%20Two/solution.c) |
 | 1806A | [Walking Master](https://codeforces.com/contest/1806/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1806/A%20-%20Walking%20Master/solution.c) |
 | 1814A | [Coins](https://codeforces.com/contest/1814/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1814/A%20-%20Coins/solution.c) |
@@ -125,9 +162,12 @@
 | 1858A | [Buttons](https://codeforces.com/contest/1858/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1858/A%20-%20Buttons/solution.c) |
 | 1859A | [United We Stand](https://codeforces.com/contest/1859/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1859/A%20-%20United%20We%20Stand/solution.c) |
 | 1866A | [Ambitious Kid](https://codeforces.com/contest/1866/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1866/A%20-%20Ambitious%20Kid/solution.c) |
+| 1873C | [Target Practice](https://codeforces.com/contest/1873/problem/C) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1873/C%20-%20Target%20Practice/solution.cpp) |
 | 1877A | [Goals of Victory](https://codeforces.com/contest/1877/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1877/A%20-%20Goals%20of%20Victory/solution.c) |
+| 1878C | [Vasilije in Cacak](https://codeforces.com/contest/1878/problem/C) | 900 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1878/C%20-%20Vasilije%20in%20Cacak/solution.c) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.c) |
 | 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1901/A%20-%20Line%20Trip/solution.c) |
+| 2211A | [Antimedian Deletion](https://codeforces.com/contest/2211/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2211/A%20-%20Antimedian%20Deletion/solution.cpp) |
 
 ### number theory
 
@@ -136,14 +176,26 @@
 | 1845A | [Forbidden Integer](https://codeforces.com/contest/1845/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1845/A%20-%20Forbidden%20Integer/solution.c) |
 | 1859A | [United We Stand](https://codeforces.com/contest/1859/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1859/A%20-%20United%20We%20Stand/solution.c) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.c) |
+| 2210A | [A Simple Sequence](https://codeforces.com/contest/2210/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2210/A%20-%20A%20Simple%20Sequence/solution.cpp) |
 
 ### sortings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1783A | [Make it Beautiful](https://codeforces.com/contest/1783/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1783/A%20-%20Make%20it%20Beautiful/solution.cpp) |
+| 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.cpp) |
 | 1896A | [Jagged Swaps](https://codeforces.com/contest/1896/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1896/A%20-%20Jagged%20Swaps/solution.c) |
 | 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.c) |
 | 2200B | [Deletion Sort](https://codeforces.com/contest/2200/problem/B) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2200/B%20-%20Deletion%20Sort/solution.c) |
+
+### strings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1881A | [Don't Try to Count](https://codeforces.com/contest/1881/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/soham598-12/CodeForces/blob/HEAD/1881/A%20-%20Don't%20Try%20to%20Count/solution.cpp) |
+| 1883B | [Chemistry](https://codeforces.com/contest/1883/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1883/B%20-%20Chemistry/solution.cpp) |
+| 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.c) |
+| 2207A | [1-1](https://codeforces.com/contest/2207/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2207/A%20-%201-1/solution.c) |
 
 ### two pointers
 
