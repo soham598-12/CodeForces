@@ -6,32 +6,33 @@
 
 | Total Problems | Topics |
 |---|---|
-| 118 | 20 |
+| 133 | 21 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [binary search](#binary-search) (2)
-- [bitmasks](#bitmasks) (5)
-- [brute force](#brute-force) (20)
+- [Uncategorized](#uncategorized) (1)
+- [binary search](#binary-search) (5)
+- [bitmasks](#bitmasks) (6)
+- [brute force](#brute-force) (22)
 - [combinatorics](#combinatorics) (2)
-- [constructive algorithms](#constructive-algorithms) (21)
-- [data structures](#data-structures) (6)
+- [constructive algorithms](#constructive-algorithms) (22)
+- [data structures](#data-structures) (7)
 - [dfs and similar](#dfs-and-similar) (1)
-- [dp](#dp) (5)
-- [games](#games) (5)
+- [dp](#dp) (9)
+- [games](#games) (6)
 - [geometry](#geometry) (1)
 - [graph matchings](#graph-matchings) (2)
 - [graphs](#graphs) (1)
-- [greedy](#greedy) (48)
-- [implementation](#implementation) (32)
-- [math](#math) (54)
+- [greedy](#greedy) (58)
+- [implementation](#implementation) (36)
+- [math](#math) (56)
 - [number theory](#number-theory) (17)
-- [sortings](#sortings) (22)
-- [strings](#strings) (11)
-- [two pointers](#two-pointers) (5)
+- [sortings](#sortings) (25)
+- [strings](#strings) (13)
+- [two pointers](#two-pointers) (9)
 
 ---
 
@@ -41,12 +42,21 @@
 |---|---------|------------|----------|
 | 2214A | [Odd One Out](https://codeforces.com/contest/2214/problem/A) | Unrated | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2214/A%20-%20Odd%20One%20Out/solution.c) |
 
+### Uncategorized
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2269C | [K Is Important](https://codeforces.com/contest/2269/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2269/C%20-%20K%20Is%20Important/solution.cpp) |
+
 ### binary search
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 165B | [Burning Midnight Oil](https://codeforces.com/contest/165/problem/B) | 1500 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/165/B%20-%20Burning%20Midnight%20Oil/solution.cpp) |
+| 279B | [Books](https://codeforces.com/contest/279/problem/B) | 1400 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/279/B%20-%20Books/solution.cpp) |
 | 474B | [Worms](https://codeforces.com/contest/474/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/474/B%20-%20Worms/solution.cpp) |
 | 1324D | [Pair of Topics](https://codeforces.com/contest/1324/problem/D) | 1400 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1324/D%20-%20Pair%20of%20Topics/solution.cpp) |
+| 1593C | [Save More Mice](https://codeforces.com/contest/1593/problem/C) | 1000 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/1593/C%20-%20Save%20More%20Mice/solution.cpp) |
 
 ### bitmasks
 
@@ -55,6 +65,7 @@
 | 579A | [Raising Bacteria](https://codeforces.com/contest/579/problem/A) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/579/A%20-%20Raising%20Bacteria/solution.cpp) |
 | 912B | [New Year's Eve](https://codeforces.com/contest/912/problem/B) | 1300 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/912/B%20-%20New%20Year's%20Eve/solution.cpp) |
 | 1559A | [Mocha and Math](https://codeforces.com/contest/1559/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1559/A%20-%20Mocha%20and%20Math/solution.cpp) |
+| 1566C | [MAX-MEX Cut](https://codeforces.com/contest/1566/problem/C) | 1000 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/1566/C%20-%20MAX-MEX%20Cut/solution.cpp) |
 | 1805A | [We Need the Zero](https://codeforces.com/contest/1805/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1805/A%20-%20We%20Need%20the%20Zero/solution.c) |
 | 2200B | [Deletion Sort](https://codeforces.com/contest/2200/problem/B) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2200/B%20-%20Deletion%20Sort/solution.c) |
 
@@ -63,6 +74,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/soham598-12/CodeForces/blob/HEAD/4/A%20-%20Watermelon/solution.cpp) |
+| 279B | [Books](https://codeforces.com/contest/279/problem/B) | 1400 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/279/B%20-%20Books/solution.cpp) |
 | 363B | [Fence](https://codeforces.com/contest/363/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/363/B%20-%20Fence/solution.cpp) |
 | 893B | [Beautiful Divisors](https://codeforces.com/contest/893/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/893/B%20-%20Beautiful%20Divisors/solution.cpp) |
 | 1285C | [Fadi and LCM](https://codeforces.com/contest/1285/problem/C) | 1400 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1285/C%20-%20Fadi%20and%20LCM/solution.cpp) |
@@ -82,6 +94,7 @@
 | 2200B | [Deletion Sort](https://codeforces.com/contest/2200/problem/B) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2200/B%20-%20Deletion%20Sort/solution.c) |
 | 2204A | [Passing the Ball](https://codeforces.com/contest/2204/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2204/A%20-%20Passing%20the%20Ball/solution.c) |
 | 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.cpp) |
+| 2269B | [KiaKio and Squared Numbers](https://codeforces.com/contest/2269/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2269/B%20-%20KiaKio%20and%20Squared%20Numbers/solution.cpp) |
 
 ### combinatorics
 
@@ -99,6 +112,7 @@
 | 1389A | [LCM Problem](https://codeforces.com/contest/1389/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1389/A%20-%20LCM%20Problem/solution.cpp) |
 | 1537B | [Bad Boy](https://codeforces.com/contest/1537/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1537/B%20-%20Bad%20Boy/solution.cpp) |
 | 1559A | [Mocha and Math](https://codeforces.com/contest/1559/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1559/A%20-%20Mocha%20and%20Math/solution.cpp) |
+| 1566C | [MAX-MEX Cut](https://codeforces.com/contest/1566/problem/C) | 1000 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/1566/C%20-%20MAX-MEX%20Cut/solution.cpp) |
 | 1665B | [Array Cloning Technique](https://codeforces.com/contest/1665/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1665/B%20-%20Array%20Cloning%20Technique/solution.cpp) |
 | 1738B | [Prefix Sum Addicts](https://codeforces.com/contest/1738/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1738/B%20-%20Prefix%20Sum%20Addicts/solution.cpp) |
 | 1761A | [Two Permutations](https://codeforces.com/contest/1761/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1761/A%20-%20Two%20Permutations/solution.c) |
@@ -124,6 +138,7 @@
 | 1165B | [Polycarp Training](https://codeforces.com/contest/1165/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1165/B%20-%20Polycarp%20Training/solution.cpp) |
 | 1324D | [Pair of Topics](https://codeforces.com/contest/1324/problem/D) | 1400 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1324/D%20-%20Pair%20of%20Topics/solution.cpp) |
 | 1380A | [Three Indices](https://codeforces.com/contest/1380/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1380/A%20-%20Three%20Indices/solution.cpp) |
+| 1692G | [2^Sort](https://codeforces.com/contest/1692/problem/G) | 1400 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1692/G%20-%202%5ESort/solution.cpp) |
 | 1807D | [Odd Queries](https://codeforces.com/contest/1807/problem/D) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1807/D%20-%20Odd%20Queries/solution.cpp) |
 | 2264B | [Knife's Pill Farm](https://codeforces.com/contest/2264/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2264/B%20-%20Knife's%20Pill%20Farm/solution.cpp) |
 
@@ -140,6 +155,10 @@
 | 363B | [Fence](https://codeforces.com/contest/363/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/363/B%20-%20Fence/solution.cpp) |
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.cpp) |
 | 489B | [BerSU Ball](https://codeforces.com/contest/489/problem/B) | 1200 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/489/B%20-%20BerSU%20Ball/solution.cpp) |
+| 1304C | [Air Conditioner](https://codeforces.com/contest/1304/problem/C) | 1500 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1304/C%20-%20Air%20Conditioner/solution.cpp) |
+| 1566C | [MAX-MEX Cut](https://codeforces.com/contest/1566/problem/C) | 1000 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/1566/C%20-%20MAX-MEX%20Cut/solution.cpp) |
+| 1692G | [2^Sort](https://codeforces.com/contest/1692/problem/G) | 1400 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1692/G%20-%202%5ESort/solution.cpp) |
+| 1941C | [Rudolf and the Ugly String](https://codeforces.com/contest/1941/problem/C) | 900 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/1941/C%20-%20Rudolf%20and%20the%20Ugly%20String/solution.cpp) |
 | 2210A | [A Simple Sequence](https://codeforces.com/contest/2210/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2210/A%20-%20A%20Simple%20Sequence/solution.cpp) |
 | 2295E | [Division Path](https://codeforces.com/contest/2295/problem/E) | Unrated | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/2295/E%20-%20Division%20Path/solution.cpp) |
 
@@ -152,6 +171,7 @@
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.c) |
 | 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.cpp) |
 | 2263A | [Min Max Game](https://codeforces.com/contest/2263/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2263/A%20-%20Min%20Max%20Game/solution.cpp) |
+| 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2266/B%20-%20Three%20Piles/solution.cpp) |
 
 ### geometry
 
@@ -188,12 +208,17 @@
 | 1139B | [Chocolates](https://codeforces.com/contest/1139/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1139/B%20-%20Chocolates/solution.cpp) |
 | 1165B | [Polycarp Training](https://codeforces.com/contest/1165/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1165/B%20-%20Polycarp%20Training/solution.cpp) |
 | 1197B | [Pillars](https://codeforces.com/contest/1197/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1197/B%20-%20Pillars/solution.cpp) |
+| 1251C | [Minimize The Integer](https://codeforces.com/contest/1251/problem/C) | 1600 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1251/C%20-%20Minimize%20The%20Integer/solution.cpp) |
 | 1294C | [Product of Three Numbers](https://codeforces.com/contest/1294/problem/C) | 1300 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1294/C%20-%20Product%20of%20Three%20Numbers/solution.cpp) |
+| 1304C | [Air Conditioner](https://codeforces.com/contest/1304/problem/C) | 1500 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1304/C%20-%20Air%20Conditioner/solution.cpp) |
 | 1389A | [LCM Problem](https://codeforces.com/contest/1389/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1389/A%20-%20LCM%20Problem/solution.cpp) |
 | 1440B | [Sum of Medians](https://codeforces.com/contest/1440/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1440/B%20-%20Sum%20of%20Medians/solution.cpp) |
 | 1471A | [Strange Partition](https://codeforces.com/contest/1471/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1471/A%20-%20Strange%20Partition/solution.cpp) |
 | 1537B | [Bad Boy](https://codeforces.com/contest/1537/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1537/B%20-%20Bad%20Boy/solution.cpp) |
 | 1543A | [Exciting Bets](https://codeforces.com/contest/1543/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1543/A%20-%20Exciting%20Bets/solution.cpp) |
+| 1566C | [MAX-MEX Cut](https://codeforces.com/contest/1566/problem/C) | 1000 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/1566/C%20-%20MAX-MEX%20Cut/solution.cpp) |
+| 1593C | [Save More Mice](https://codeforces.com/contest/1593/problem/C) | 1000 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/1593/C%20-%20Save%20More%20Mice/solution.cpp) |
+| 1605B | [Reverse Sort](https://codeforces.com/contest/1605/problem/B) | 1000 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/1605/B%20-%20Reverse%20Sort/solution.cpp) |
 | 1665B | [Array Cloning Technique](https://codeforces.com/contest/1665/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1665/B%20-%20Array%20Cloning%20Technique/solution.cpp) |
 | 1675B | [Make It Increasing](https://codeforces.com/contest/1675/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1675/B%20-%20Make%20It%20Increasing/solution.cpp) |
 | 1722D | [Line](https://codeforces.com/contest/1722/problem/D) | 1100 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/1722/D%20-%20Line/solution.cpp) |
@@ -214,6 +239,7 @@
 | 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.c) |
 | 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1901/A%20-%20Line%20Trip/solution.c) |
 | 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.c) |
+| 1941C | [Rudolf and the Ugly String](https://codeforces.com/contest/1941/problem/C) | 900 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/1941/C%20-%20Rudolf%20and%20the%20Ugly%20String/solution.cpp) |
 | 2185B | [Prefix Max](https://codeforces.com/contest/2185/problem/B) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2185/B%20-%20Prefix%20Max/solution.c) |
 | 2200A | [Eating Game](https://codeforces.com/contest/2200/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2200/A%20-%20Eating%20Game/solution.c) |
 | 2200B | [Deletion Sort](https://codeforces.com/contest/2200/problem/B) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2200/B%20-%20Deletion%20Sort/solution.c) |
@@ -224,12 +250,18 @@
 | 2218C | [The 67th Permutation Problem](https://codeforces.com/contest/2218/problem/C) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2218/C%20-%20The%2067th%20Permutation%20Problem/solution.cpp) |
 | 2236B | [Tatar TV Show](https://codeforces.com/contest/2236/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2236/B%20-%20Tatar%20TV%20Show/solution.cpp) |
 | 2264B | [Knife's Pill Farm](https://codeforces.com/contest/2264/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2264/B%20-%20Knife's%20Pill%20Farm/solution.cpp) |
+| 2266A | [Good Contest](https://codeforces.com/contest/2266/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2266/A%20-%20Good%20Contest/solution.cpp) |
+| 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2266/B%20-%20Three%20Piles/solution.cpp) |
+| 2266C | [AND, OR, Sort!](https://codeforces.com/contest/2266/problem/C) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2266/C%20-%20AND%2C%20OR%2C%20Sort!/solution.cpp) |
+| 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.cpp) |
 
 ### implementation
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 165B | [Burning Midnight Oil](https://codeforces.com/contest/165/problem/B) | 1500 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/165/B%20-%20Burning%20Midnight%20Oil/solution.cpp) |
 | 276C | [Little Girl and Maximum Sum](https://codeforces.com/contest/276/problem/C) | 1500 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/276/C%20-%20Little%20Girl%20and%20Maximum%20Sum/solution.cpp) |
+| 279B | [Books](https://codeforces.com/contest/279/problem/B) | 1400 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/279/B%20-%20Books/solution.cpp) |
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.cpp) |
 | 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.cpp) |
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.cpp) |
@@ -242,6 +274,7 @@
 | 1139B | [Chocolates](https://codeforces.com/contest/1139/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1139/B%20-%20Chocolates/solution.cpp) |
 | 1197B | [Pillars](https://codeforces.com/contest/1197/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1197/B%20-%20Pillars/solution.cpp) |
 | 1203C | [Common Divisors](https://codeforces.com/contest/1203/problem/C) | 1300 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1203/C%20-%20Common%20Divisors/solution.cpp) |
+| 1304C | [Air Conditioner](https://codeforces.com/contest/1304/problem/C) | 1500 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1304/C%20-%20Air%20Conditioner/solution.cpp) |
 | 1624B | [Make AP](https://codeforces.com/contest/1624/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1624/B%20-%20Make%20AP/solution.cpp) |
 | 1669A | [Division?](https://codeforces.com/contest/1669/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1669/A%20-%20Division%3F/solution.cpp) |
 | 1675B | [Make It Increasing](https://codeforces.com/contest/1675/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1675/B%20-%20Make%20It%20Increasing/solution.cpp) |
@@ -261,6 +294,7 @@
 | 2214A | [Odd One Out](https://codeforces.com/contest/2214/problem/A) | Unrated | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2214/A%20-%20Odd%20One%20Out/solution.c) |
 | 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.cpp) |
 | 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.cpp) |
+| 2269B | [KiaKio and Squared Numbers](https://codeforces.com/contest/2269/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2269/B%20-%20KiaKio%20and%20Squared%20Numbers/solution.cpp) |
 
 ### math
 
@@ -320,6 +354,8 @@
 | 2236B | [Tatar TV Show](https://codeforces.com/contest/2236/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2236/B%20-%20Tatar%20TV%20Show/solution.cpp) |
 | 2256A | [Three Numbers on the Blackboard](https://codeforces.com/contest/2256/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/2256/A%20-%20Three%20Numbers%20on%20the%20Blackboard/solution.cpp) |
 | 2264B | [Knife's Pill Farm](https://codeforces.com/contest/2264/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2264/B%20-%20Knife's%20Pill%20Farm/solution.cpp) |
+| 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2266/B%20-%20Three%20Piles/solution.cpp) |
+| 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.cpp) |
 
 ### number theory
 
@@ -357,8 +393,11 @@
 | 1088B | [Ehab and subtraction](https://codeforces.com/contest/1088/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1088/B%20-%20Ehab%20and%20subtraction/solution.cpp) |
 | 1117B | [Emotes](https://codeforces.com/contest/1117/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1117/B%20-%20Emotes/solution.cpp) |
 | 1165B | [Polycarp Training](https://codeforces.com/contest/1165/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1165/B%20-%20Polycarp%20Training/solution.cpp) |
+| 1304C | [Air Conditioner](https://codeforces.com/contest/1304/problem/C) | 1500 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1304/C%20-%20Air%20Conditioner/solution.cpp) |
 | 1324D | [Pair of Topics](https://codeforces.com/contest/1324/problem/D) | 1400 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1324/D%20-%20Pair%20of%20Topics/solution.cpp) |
+| 1605B | [Reverse Sort](https://codeforces.com/contest/1605/problem/B) | 1000 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/1605/B%20-%20Reverse%20Sort/solution.cpp) |
 | 1665B | [Array Cloning Technique](https://codeforces.com/contest/1665/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1665/B%20-%20Array%20Cloning%20Technique/solution.cpp) |
+| 1692G | [2^Sort](https://codeforces.com/contest/1692/problem/G) | 1400 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1692/G%20-%202%5ESort/solution.cpp) |
 | 1722D | [Line](https://codeforces.com/contest/1722/problem/D) | 1100 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/1722/D%20-%20Line/solution.cpp) |
 | 1738B | [Prefix Sum Addicts](https://codeforces.com/contest/1738/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1738/B%20-%20Prefix%20Sum%20Addicts/solution.cpp) |
 | 1783A | [Make it Beautiful](https://codeforces.com/contest/1783/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1783/A%20-%20Make%20it%20Beautiful/solution.cpp) |
@@ -382,17 +421,23 @@
 | 1881A | [Don't Try to Count](https://codeforces.com/contest/1881/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/soham598-12/CodeForces/blob/HEAD/1881/A%20-%20Don't%20Try%20to%20Count/solution.cpp) |
 | 1883B | [Chemistry](https://codeforces.com/contest/1883/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1883/B%20-%20Chemistry/solution.cpp) |
 | 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.c) |
+| 1941C | [Rudolf and the Ugly String](https://codeforces.com/contest/1941/problem/C) | 900 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/1941/C%20-%20Rudolf%20and%20the%20Ugly%20String/solution.cpp) |
 | 2207A | [1-1](https://codeforces.com/contest/2207/problem/A) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/2207/A%20-%201-1/solution.c) |
 | 2236B | [Tatar TV Show](https://codeforces.com/contest/2236/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2236/B%20-%20Tatar%20TV%20Show/solution.cpp) |
 | 2242A | [Bigrams](https://codeforces.com/contest/2242/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2242/A%20-%20Bigrams/solution.cpp) |
+| 2266C | [AND, OR, Sort!](https://codeforces.com/contest/2266/problem/C) | 1000 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2266/C%20-%20AND%2C%20OR%2C%20Sort!/solution.cpp) |
 
 ### two pointers
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 279B | [Books](https://codeforces.com/contest/279/problem/B) | 1400 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/279/B%20-%20Books/solution.cpp) |
 | 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.cpp) |
 | 489B | [BerSU Ball](https://codeforces.com/contest/489/problem/B) | 1200 | [C++20 (GCC 13-64)](https://github.com/soham598-12/CodeForces/blob/HEAD/489/B%20-%20BerSU%20Ball/solution.cpp) |
+| 1251C | [Minimize The Integer](https://codeforces.com/contest/1251/problem/C) | 1600 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1251/C%20-%20Minimize%20The%20Integer/solution.cpp) |
+| 1304C | [Air Conditioner](https://codeforces.com/contest/1304/problem/C) | 1500 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1304/C%20-%20Air%20Conditioner/solution.cpp) |
 | 1324D | [Pair of Topics](https://codeforces.com/contest/1324/problem/D) | 1400 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1324/D%20-%20Pair%20of%20Topics/solution.cpp) |
+| 1692G | [2^Sort](https://codeforces.com/contest/1692/problem/G) | 1400 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/1692/G%20-%202%5ESort/solution.cpp) |
 | 1791C | [Prepend and Append](https://codeforces.com/contest/1791/problem/C) | 800 | [GNU C11](https://github.com/soham598-12/CodeForces/blob/HEAD/1791/C%20-%20Prepend%20and%20Append/solution.c) |
 | 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/soham598-12/CodeForces/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.cpp) |
 
